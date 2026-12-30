@@ -4,28 +4,28 @@
 
 :root {
   color-scheme: light;
-  --background: #ffffff;
-  --surface: #f4f7fd;
-  --card: #ffffff;
-  --foreground: #161e2e;
-  --muted: #5c6779;
-  --line: #e3eaf5;
-  --primary: #2563eb;
-  --primary-strong: #1d4ed8;
-  --accent: #0ea5e9;
+  --background: #f6f0e6;
+  --surface: #ede4d6;
+  --card: #fcf9f4;
+  --foreground: #141010;
+  --muted: #655855;
+  --line: #e2d7c7;
+  --primary: #b91c1c;
+  --primary-strong: #991b1b;
+  --accent: #d93829;
 }
 
 .dark {
   color-scheme: dark;
-  --background: #0b1526;
-  --surface: #0e1a33;
-  --card: #13203c;
-  --foreground: #e9f0fa;
-  --muted: #8fa1bf;
-  --line: #22324f;
-  --primary: #3b82f6;
-  --primary-strong: #60a5fa;
-  --accent: #38bdf8;
+  --background: #0b0909;
+  --surface: #141010;
+  --card: #1b1515;
+  --foreground: #f5efe6;
+  --muted: #a3958f;
+  --line: #2c2121;
+  --primary: #dc2626;
+  --primary-strong: #ef4444;
+  --accent: #e05246;
 }
 
 @theme inline {
@@ -39,17 +39,17 @@
   --color-primary-strong: var(--primary-strong);
   --color-accent: var(--accent);
 
-  --font-heading: "Montserrat", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
   --animate-float: float 7s ease-in-out infinite;
   --animate-float-slow: float 11s ease-in-out infinite;
   --animate-pulse-soft: pulse-soft 4s ease-in-out infinite;
   --animate-spin-slow: spin 24s linear infinite;
 
-  --shadow-soft: 0 8px 30px rgba(37, 99, 235, 0.09);
-  --shadow-lift: 0 20px 45px rgba(37, 99, 235, 0.15);
-  --shadow-glow: 0 0 0 1px rgba(37, 99, 235, 0.18), 0 10px 40px rgba(14, 165, 233, 0.22);
+  --shadow-soft: none;
+  --shadow-lift: none;
+  --shadow-glow: none;
 
   --radius-4xl: 2rem;
 }
@@ -92,6 +92,7 @@
   h5,
   h6 {
     @apply font-heading;
+    letter-spacing: -0.025em;
     text-wrap: balance;
   }
 

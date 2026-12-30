@@ -14,10 +14,6 @@ export default function Skills() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-grid opacity-[0.28] [mask-image:radial-gradient(ellipse_70%_55%_at_50%_0%,#000_35%,transparent_100%)] dark:opacity-[0.16]"
       />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-1/3 -z-10 h-72 w-72 rounded-full bg-primary/15 blur-3xl dark:bg-primary/10"
-      />
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading

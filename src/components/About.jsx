@@ -21,7 +21,25 @@ export default function About() {
           subtitle="UX/UI Designer & Full Stack Developer · React · Python · AI"
         />
 
-        <div className="mt-14 grid gap-10 lg:mt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        {/* Full-width editorial banner */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          className="mt-12 overflow-hidden rounded-3xl border border-line bg-card lg:mt-14"
+        >
+          <div className="aspect-[16/9] w-full overflow-hidden bg-surface sm:aspect-[21/9]">
+            <img
+              src="/bhanu-hero.jpg"
+              alt="Bhanu Shankar — UX/UI Designer & Full Stack Developer"
+              className="h-full w-full object-cover object-[50%_20%] transition-all duration-300 dark:brightness-95"
+              loading="lazy"
+            />
+          </div>
+        </motion.div>
+
+        <div className="mt-12 grid gap-10 lg:mt-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
           {/* Left: story */}
           <Reveal>
             <div className="space-y-5 text-base leading-relaxed text-muted sm:text-lg">

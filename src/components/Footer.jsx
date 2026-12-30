@@ -11,14 +11,6 @@ export default function Footer() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-surface/40 via-background to-background"
       />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-0 -z-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-16 top-0 -z-10 h-56 w-56 rounded-full bg-accent/10 blur-3xl"
-      />
 
       <div className="mx-auto max-w-6xl px-4 pt-16 pb-8 sm:px-6 lg:px-8 lg:pt-20">
         {/* Primary CTA band */}

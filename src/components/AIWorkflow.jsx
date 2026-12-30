@@ -7,10 +7,6 @@ import Reveal from "./Reveal";
 export default function AIWorkflow() {
   return (
     <section id="ai" className="relative overflow-hidden py-20 sm:py-28">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-[-10%] top-16 -z-10 h-[380px] w-[380px] rounded-full bg-gradient-to-br from-primary/15 to-accent/10 blur-3xl"
-      />
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHeading

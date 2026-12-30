@@ -106,10 +106,6 @@ export default function Contact() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-dots opacity-40 dark:opacity-20"
       />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[360px] w-[720px] -translate-x-1/2 rounded-full bg-gradient-to-br from-primary/15 to-accent/10 blur-3xl"
-      />
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center">

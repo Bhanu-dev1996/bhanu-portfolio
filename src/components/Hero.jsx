@@ -72,14 +72,6 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-grid opacity-[0.35] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,#000_40%,transparent_100%)] dark:opacity-[0.22]"
       />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-32 right-[-10%] -z-10 h-[420px] w-[420px] rounded-full bg-gradient-to-br from-primary/25 to-accent/20 blur-3xl dark:from-primary/20 dark:to-accent/10"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-[-12%] -z-10 h-[360px] w-[360px] rounded-full bg-accent/15 blur-3xl dark:bg-accent/10"
-      />
 
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8 lg:px-8">
         {/* Left: copy */}
@@ -163,12 +155,6 @@ export default function Hero() {
           className="relative mx-auto w-full max-w-md lg:max-w-none"
         >
           <div className="relative">
-            {/* glow */}
-            <div
-              aria-hidden="true"
-              className="absolute inset-8 -z-10 rounded-full bg-gradient-to-br from-primary/30 to-accent/20 blur-2xl"
-            />
-
             {/* main card: design -> code */}
             <div className="overflow-hidden rounded-3xl border border-line bg-card shadow-lift">
               <div className="flex items-center gap-2 border-b border-line bg-surface px-5 py-3">
